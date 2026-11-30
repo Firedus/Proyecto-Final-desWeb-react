@@ -3,8 +3,8 @@
 Plataforma web que conecta a adultos mayores en búsqueda de oportunidades laborales (candidatos) con empresas que ofrecen vacantes adaptadas a sus necesidades, administrada y validada por AMAC. Esta aplicación corresponde a la migración completa de la interfaz estática hacia una Single Page Application (SPA) funcional construida con **React + Vite**, respaldada por **Supabase** (PostgreSQL, Auth y Row Level Security) y desplegada con integración continua en **Vercel**.
 
 * **Aplicación en producción (Vercel):** [https://proyecto-final-desweb-react2-i2t4ja34k.vercel.app](https://proyecto-final-desweb-react2-i2t4ja34k.vercel.app)
-* **Video de presentación:** [Enlace a YouTube / Drive / OneDrive](https://PEGA-AQUI-EL-ENLACE-DEL-VIDEO)
-* **Diapositivas:** [Enlace a presentación](https://PEGA-AQUI-EL-ENLACE-DE-DIAPOSITIVAS)
+* **Video de presentación:** https://youtu.be/RcDnqMgCOaE
+* **Diapositivas:** https://docs.google.com/presentation/d/1usgrRLonzX0EkrvaiMaN9vdYj7DUww8p/edit?usp=sharing&ouid=118192588143400551792&rtpof=true&sd=true
 
 ---
 
